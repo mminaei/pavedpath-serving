@@ -1,0 +1,30 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Model weights, checkpoints, and adapters (never commit)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.onnx
+models/
+weights/
+checkpoints/
+finetune/checkpoints/
+finetune/adapter/
+finetune/output/
+
+# Logs and local secrets
+*.log
+.env
+.DS_Store
