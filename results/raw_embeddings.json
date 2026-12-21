@@ -1,0 +1,76 @@
+{
+  "vllm": {
+    "engine": "vllm",
+    "status": "ok",
+    "dim": 4096,
+    "single": {
+      "latency": {
+        "count": 128,
+        "mean_ms": 13.668055047673988,
+        "p50_ms": 13.655548973474652,
+        "p99_ms": 15.570603423984723,
+        "min_ms": 12.04563898500055,
+        "max_ms": 17.00139802414924
+      },
+      "wall_time_s": 1.751,
+      "texts_per_s": 73.12
+    },
+    "batched": {
+      "batch_size": 128,
+      "wall_time_s": 0.683,
+      "texts_per_s": 187.44
+    },
+    "self_batch_vs_single_min_cos": 0.999999,
+    "sanity": {
+      "total_pairs": 8,
+      "anchor_rank1_hits": 7,
+      "mutual_rank1_hits": 7,
+      "directional_hits": 14,
+      "directional_total": 16,
+      "mean_twin_cosine": 0.86603,
+      "min_twin_cosine": 0.72508,
+      "mean_unrelated_cosine": 0.51566
+    }
+  },
+  "hf": {
+    "engine": "hf",
+    "status": "ok",
+    "loader_note": "transformers + AutoAWQForCausalLM.from_quantized (fuse_layers=False, safetensors=True, device_map={'': 0})",
+    "dim": 4096,
+    "single": {
+      "latency": {
+        "count": 128,
+        "mean_ms": 28.01206261574407,
+        "p50_ms": 28.23423797963187,
+        "p99_ms": 30.527684671105817,
+        "min_ms": 24.944434058852494,
+        "max_ms": 37.013703025877476
+      },
+      "wall_time_s": 3.587,
+      "texts_per_s": 35.69
+    },
+    "batched": {
+      "batch_size": 128,
+      "wall_time_s": 1.32,
+      "texts_per_s": 96.97
+    },
+    "self_batch_vs_single_min_cos": 0.999997,
+    "sanity": {
+      "total_pairs": 8,
+      "anchor_rank1_hits": 7,
+      "mutual_rank1_hits": 7,
+      "directional_hits": 14,
+      "directional_total": 16,
+      "mean_twin_cosine": 0.86615,
+      "min_twin_cosine": 0.72562,
+      "mean_unrelated_cosine": 0.51567
+    }
+  },
+  "agreement": {
+    "dim": 4096,
+    "mean_cos": 0.999999,
+    "min_cos": 0.999997,
+    "p50_cos": 0.999999,
+    "max_cos": 0.999999
+  }
+}

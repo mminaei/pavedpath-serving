@@ -1,0 +1,3411 @@
+{
+  "vllm": {
+    "engine": "vllm",
+    "status": "ok",
+    "num_pairs": 240,
+    "total_input_tokens": 8899,
+    "single": {
+      "wall_time_s": 4.562,
+      "prompts_per_s": 52.61,
+      "input_tok_per_s": 1950.7
+    },
+    "batched": {
+      "wall_time_s": 2.156,
+      "prompts_per_s": 111.3,
+      "input_tok_per_s": 4126.8
+    },
+    "scores": [
+      {
+        "query_id": "q01",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -96.860226,
+        "cand_len": 26
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -83.21662,
+        "cand_len": 20
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -75.559874,
+        "cand_len": 18
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -86.169081,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -75.947101,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -72.868091,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -84.856296,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -75.967635,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -63.834094,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -72.569127,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -60.521325,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -107.854557,
+        "cand_len": 20
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -52.576328,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -64.977267,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -55.123258,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -63.064324,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -54.184911,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -57.204608,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -48.820239,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -57.633495,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -55.304026,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -50.659197,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c03",
+        "relevant": true,
+        "logprob_sum": -126.246344,
+        "cand_len": 25
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -86.625347,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -56.188076,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -65.142047,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -57.312526,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -54.854593,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -66.020896,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -53.994828,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -50.290868,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -60.883948,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -46.392365,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c04",
+        "relevant": true,
+        "logprob_sum": -130.851729,
+        "cand_len": 32
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -67.442515,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -57.767109,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -58.948589,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -62.709863,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -66.992513,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -41.270464,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -51.987999,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -34.245734,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -81.870047,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -56.787503,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c05",
+        "relevant": true,
+        "logprob_sum": -99.410188,
+        "cand_len": 26
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -49.694132,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -44.531582,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -60.995206,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -63.756201,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -59.880721,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -63.47688,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -71.670049,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c03",
+        "relevant": true,
+        "logprob_sum": -109.876964,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -63.062426,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -73.601316,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -69.97748,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -63.605676,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -55.73624,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -48.956985,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -70.183292,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -57.904104,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -86.460936,
+        "cand_len": 23
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -54.685769,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -56.956967,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -58.604519,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -69.412921,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -71.775564,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -45.719247,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -56.111081,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -57.112677,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -118.528465,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -65.250433,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -84.101482,
+        "cand_len": 19
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -98.527009,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -68.236406,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -69.121321,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -61.230378,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -51.693295,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -64.116108,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -55.724981,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -53.413701,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -43.280874,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c03",
+        "relevant": true,
+        "logprob_sum": -111.250919,
+        "cand_len": 23
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -59.588606,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -61.276307,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -52.894327,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -55.014041,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -55.851497,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -52.042527,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -48.219188,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -85.093951,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -144.508765,
+        "cand_len": 29
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -67.861976,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -73.54949,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -61.723277,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -58.555092,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -49.220883,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -45.532672,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -62.985867,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -62.548427,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -69.906051,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -87.20821,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -58.806336,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -59.696096,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -49.98622,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -62.198302,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -64.038957,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -59.572438,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -59.155141,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -47.714123,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -95.566671,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -51.245473,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -51.397254,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -54.21742,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -46.93315,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -42.146008,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -52.055607,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -54.605945,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -54.173767,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -52.58316,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -61.473809,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -124.270524,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -63.737019,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -52.077558,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -77.262282,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -53.443008,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -59.261633,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -63.246099,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -53.203819,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -50.904411,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -62.31634,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -83.755144,
+        "cand_len": 23
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -70.223511,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -68.124376,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -69.083345,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -63.611359,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -76.939505,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -61.953028,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -67.795696,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -58.978915,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -51.318902,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -94.869219,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -53.169008,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -55.054261,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -50.666403,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -52.801744,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -69.551176,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -62.07127,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -52.406422,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -43.073544,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -80.660397,
+        "cand_len": 30
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -65.237171,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -62.34145,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -80.631985,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -43.847458,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -60.4788,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -48.000229,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -53.924745,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -56.859212,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -65.448027,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -48.674347,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -119.858195,
+        "cand_len": 28
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -70.646292,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -41.485045,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -48.182166,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -60.856992,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -47.968694,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -62.921543,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -51.702631,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -53.915582,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -78.510559,
+        "cand_len": 21
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -58.509154,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -59.051526,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -53.864574,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -46.907004,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -56.485524,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -62.893119,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -45.431334,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -51.760925,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -45.056987,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -50.226997,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -75.717975,
+        "cand_len": 25
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -50.126139,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -54.427469,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -52.890089,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -54.340034,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -60.807615,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -52.811675,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -48.130676,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -69.278948,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -58.791067,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -89.397675,
+        "cand_len": 32
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -45.18121,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -51.100257,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -43.738252,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -62.35776,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -56.302616,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -50.40846,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -45.122763,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -40.432067,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -96.374902,
+        "cand_len": 21
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -56.956324,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -43.216402,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -53.671789,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -46.22752,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -46.642771,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -49.584885,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -40.944732,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -42.902262,
+        "cand_len": 8
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -46.36913,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -92.815468,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -71.350933,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -48.285132,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -55.54519,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -49.882067,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -61.894445,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -62.824944,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -57.233141,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -53.552407,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -53.987471,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -74.745128,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -56.18764,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -71.601222,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -62.965633,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -56.919665,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -50.663844,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -70.081242,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -59.13689,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -58.490701,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -56.079462,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -111.628522,
+        "cand_len": 30
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -44.42494,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -54.476821,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -50.099357,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -72.493084,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -47.329748,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -54.393801,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -44.845998,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -54.592992,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -59.459631,
+        "cand_len": 9
+      }
+    ]
+  },
+  "hf": {
+    "engine": "hf",
+    "status": "ok",
+    "loader_note": "transformers + AutoAWQForCausalLM.from_quantized (fuse_layers=False, safetensors=True, device_map={'': 0})",
+    "num_pairs": 240,
+    "total_input_tokens": 8899,
+    "single": {
+      "wall_time_s": 9.056,
+      "prompts_per_s": 26.5,
+      "input_tok_per_s": 982.6
+    },
+    "batched": {
+      "batch_note": "24 per-query batches of 10 candidates",
+      "wall_time_s": 6.236,
+      "prompts_per_s": 38.49,
+      "input_tok_per_s": 1427.1
+    },
+    "scores": [
+      {
+        "query_id": "q01",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -96.844193,
+        "cand_len": 26
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -83.239471,
+        "cand_len": 20
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -75.50914,
+        "cand_len": 18
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -86.15596,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -76.010132,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -72.875549,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -84.814178,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -75.969849,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -63.85244,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q01",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -72.605843,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -60.493126,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -107.839005,
+        "cand_len": 20
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -52.590996,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -64.959747,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -55.102501,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -63.066978,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -54.160488,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -57.272861,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -48.811653,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q02",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -57.643501,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -55.313194,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -50.612465,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c03",
+        "relevant": true,
+        "logprob_sum": -126.306549,
+        "cand_len": 25
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -86.644226,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -56.22374,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -65.145874,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -57.326218,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -54.860283,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -66.009094,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q03",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -53.984112,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -50.291832,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -60.875191,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -46.374809,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c04",
+        "relevant": true,
+        "logprob_sum": -130.826355,
+        "cand_len": 32
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -67.424347,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -57.758396,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -58.920063,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -62.716812,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -66.953842,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q04",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -41.25095,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -52.001289,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -34.251228,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -81.855286,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -56.743912,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c05",
+        "relevant": true,
+        "logprob_sum": -99.415375,
+        "cand_len": 26
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -49.694447,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -44.523766,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -60.99699,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -63.749107,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q05",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -59.883434,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -63.496189,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -71.705643,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c03",
+        "relevant": true,
+        "logprob_sum": -109.915009,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -63.054615,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -73.639824,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -69.968231,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -63.58168,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -55.711494,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -48.970093,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q06",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -70.200806,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -57.962467,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -86.391228,
+        "cand_len": 23
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -54.70734,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -56.985554,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -58.653397,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -69.398972,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -71.782837,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -45.726143,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -56.070156,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q07",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -57.104969,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -118.540955,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -65.300964,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -84.154205,
+        "cand_len": 19
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -98.519562,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -68.203506,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -69.115067,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -61.255707,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -51.697685,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -64.151604,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q08",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -55.735397,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -53.473881,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -43.262619,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c03",
+        "relevant": true,
+        "logprob_sum": -111.278618,
+        "cand_len": 23
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -59.542496,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -61.33197,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -52.877342,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -54.999348,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -55.791946,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -51.998257,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q09",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -48.22031,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -85.026085,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -144.511444,
+        "cand_len": 29
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -67.85833,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -73.545914,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -61.765503,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -58.555649,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -49.199772,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -45.515198,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -63.006489,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q10",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -62.534977,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -69.972214,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -87.156433,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -58.822517,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -59.736595,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -50.039913,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -62.272659,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -64.03215,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -59.595848,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -59.128857,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q11",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -47.723228,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -95.566086,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -51.224945,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -51.420025,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -54.207283,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -46.915817,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -42.153122,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -52.064407,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -54.582199,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -54.180573,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q12",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -52.543106,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -61.474266,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -124.299957,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -63.709187,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -52.07019,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -77.25106,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -53.422134,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -59.231079,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -63.231941,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -53.200962,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q13",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -50.901783,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -62.396606,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -83.836678,
+        "cand_len": 23
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -70.252815,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -68.165779,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -69.071846,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -63.580544,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -76.910263,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -61.958755,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -67.789108,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q14",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -59.023407,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -51.293907,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -94.860733,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -53.209606,
+        "cand_len": 17
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -54.997986,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -50.638939,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -52.81496,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -69.570076,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -62.089302,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -52.399128,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q15",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -43.055161,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -80.75206,
+        "cand_len": 30
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -65.309128,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -62.36425,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -80.657555,
+        "cand_len": 16
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -43.842628,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -60.459747,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -48.069229,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -53.946526,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -56.840076,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q16",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -65.445663,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -48.632019,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -119.857765,
+        "cand_len": 28
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -70.685265,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -41.471191,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -48.156288,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -60.844757,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -47.993546,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -62.965103,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -51.693882,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q17",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -53.934875,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -78.541763,
+        "cand_len": 21
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -58.528851,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -59.079651,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -53.873848,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -46.923233,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -56.54591,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -62.928391,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -45.411148,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -51.785957,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q18",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -45.107544,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -50.245861,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -75.738327,
+        "cand_len": 25
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -50.155964,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -54.417465,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -52.876987,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -54.356606,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -60.841389,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -52.828003,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -48.137398,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q19",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -69.29332,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c01",
+        "relevant": false,
+        "logprob_sum": -58.757271,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c02",
+        "relevant": true,
+        "logprob_sum": -89.439308,
+        "cand_len": 32
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -45.183155,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -51.108047,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -43.708626,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -62.377022,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -56.239208,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -50.394207,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -45.16626,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q20",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -40.426605,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -96.363289,
+        "cand_len": 21
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -56.961105,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -43.214314,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -53.716087,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -46.239677,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -46.646873,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -49.609753,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -40.937897,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -42.94471,
+        "cand_len": 8
+      },
+      {
+        "query_id": "q21",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -46.394833,
+        "cand_len": 9
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -92.793472,
+        "cand_len": 27
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -71.309143,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -48.235172,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -55.57988,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -49.830406,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -61.847816,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -62.846783,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -57.166748,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -53.552345,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q22",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -54.00243,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -74.811577,
+        "cand_len": 24
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -56.174431,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -71.57753,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -62.96965,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -56.935753,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -50.637478,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -70.078453,
+        "cand_len": 12
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -59.156883,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -58.502678,
+        "cand_len": 14
+      },
+      {
+        "query_id": "q23",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -56.091049,
+        "cand_len": 10
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c01",
+        "relevant": true,
+        "logprob_sum": -111.618484,
+        "cand_len": 30
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c02",
+        "relevant": false,
+        "logprob_sum": -44.397297,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c03",
+        "relevant": false,
+        "logprob_sum": -54.459496,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c04",
+        "relevant": false,
+        "logprob_sum": -50.119247,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c05",
+        "relevant": false,
+        "logprob_sum": -72.449295,
+        "cand_len": 15
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c06",
+        "relevant": false,
+        "logprob_sum": -47.356018,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c07",
+        "relevant": false,
+        "logprob_sum": -54.379196,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c08",
+        "relevant": false,
+        "logprob_sum": -44.853432,
+        "cand_len": 13
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c09",
+        "relevant": false,
+        "logprob_sum": -54.621597,
+        "cand_len": 11
+      },
+      {
+        "query_id": "q24",
+        "cand_id": "c10",
+        "relevant": false,
+        "logprob_sum": -59.434238,
+        "cand_len": 9
+      }
+    ],
+    "max_abs_diff_single_vs_batch": 0.10526
+  },
+  "agreement": {
+    "num_queries": 24,
+    "top1_agree_count": 24,
+    "top1_agree_pct": 100.0,
+    "mean_spearman": 0.99949,
+    "min_spearman": 0.98788,
+    "mean_abs_logprob_diff": 0.0242,
+    "vllm_relevant_top1": 0,
+    "hf_relevant_top1": 0
+  }
+}

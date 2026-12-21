@@ -1,0 +1,790 @@
+{
+  "vllm": {
+    "engine": "vllm",
+    "status": "ok",
+    "api_note": "StructuredOutputsParams(json=PERSON_RECORD_SCHEMA) in vLLM 0.33.0",
+    "single": {
+      "latency": {
+        "count": 40,
+        "mean_ms": 373.39564853173215,
+        "p50_ms": 375.1388164819218,
+        "p99_ms": 405.2308718999848,
+        "min_ms": 348.07672805618495,
+        "max_ms": 409.36259005684406
+      },
+      "wall_time_s": 14.937,
+      "docs_per_s": 2.68
+    },
+    "batched": {
+      "batch_size": 40,
+      "wall_time_s": 0.753,
+      "docs_per_s": 53.12
+    },
+    "quality": {
+      "total": 40,
+      "json_parse_count": 40,
+      "json_parse_pct": 100.0,
+      "schema_valid_count": 40,
+      "schema_valid_pct": 100.0,
+      "exact_field_match_count": 40,
+      "exact_field_match_pct": 100.0,
+      "failure_reasons": {},
+      "items": [
+        {
+          "id": "ext_01",
+          "latency_ms": 352.32,
+          "text": "{\n  \"name\": \"Elena Vance\",\n  \"date\": \"2026-03-14\",\n  \"city\": \"Seattle\",\n  \"amount\": 1284.50\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_02",
+          "latency_ms": 384.6,
+          "text": "{\n  \"name\": \"Marcus Halvorsen\",\n  \"date\": \"2026-01-22\",\n  \"city\": \"Chicago\",\n  \"amount\": 3400\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_03",
+          "latency_ms": 385.36,
+          "text": "{\n  \"name\": \"Priya Natarajan\",\n  \"date\": \"2026-04-03\",\n  \"city\": \"Austin\",\n  \"amount\": 475.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_04",
+          "latency_ms": 396.56,
+          "text": "{\n  \"name\": \"David Okafor\",\n  \"date\": \"2026-02-19\",\n  \"city\": \"Denver\",\n  \"amount\": 890.25\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_05",
+          "latency_ms": 367.75,
+          "text": "{\n  \"name\": \"Hannah Lindqvist\",\n  \"date\": \"2026-05-08\",\n  \"city\": \"Boston\",\n  \"amount\": 6250.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_06",
+          "latency_ms": 352.32,
+          "text": "{\n  \"name\": \"Carlos Mendoza\",\n  \"date\": \"2026-06-11\",\n  \"city\": \"Portland\",\n  \"amount\": 612.75\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_07",
+          "latency_ms": 374.68,
+          "text": "{\n  \"name\": \"Mei-Ling Zhou\",\n  \"date\": \"2026-07-04\",\n  \"city\": \"Toronto\",\n  \"amount\": 1145.80\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_08",
+          "latency_ms": 372.72,
+          "text": "{\n  \"name\": \"Samuel Adeyemi\",\n  \"date\": \"2026-08-27\",\n  \"city\": \"Atlanta\",\n  \"amount\": 2310.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_09",
+          "latency_ms": 383.41,
+          "text": "{\n  \"name\": \"Clara Kowalski\",\n  \"date\": \"2026-09-09\",\n  \"city\": \"Minneapolis\",\n  \"amount\": 328.40\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_10",
+          "latency_ms": 398.77,
+          "text": "{\n  \"name\": \"Tariq Al-Mansoor\",\n  \"date\": \"2026-10-15\",\n  \"city\": \"San Diego\",\n  \"amount\": 4950.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_11",
+          "latency_ms": 390.69,
+          "text": "{\n  \"name\": \"Sofia Pellegrini\",\n  \"date\": \"2026-11-02\",\n  \"city\": \"Montreal\",\n  \"amount\": 742.15\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_12",
+          "latency_ms": 382.04,
+          "text": "{\n  \"name\": \"Kenji Takahashi\",\n  \"date\": \"2026-12-06\",\n  \"city\": \"Vancouver\",\n  \"amount\": 8500.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_13",
+          "latency_ms": 348.61,
+          "text": "{\n  \"name\": \"Rebecca Morales\",\n  \"date\": \"2026-01-30\",\n  \"city\": \"Phoenix\",\n  \"amount\": 189.95\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_14",
+          "latency_ms": 371.08,
+          "text": "{\n  \"name\": \"Liam O'Connor\",\n  \"date\": \"2026-02-14\",\n  \"city\": \"Dublin\",\n  \"amount\": 1520.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_15",
+          "latency_ms": 381.85,
+          "text": "{\n  \"name\": \"Nadia Benali\",\n  \"date\": \"2026-03-28\",\n  \"city\": \"Zurich\",\n  \"amount\": 2875.50\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_16",
+          "latency_ms": 349.07,
+          "text": "{\n  \"name\": \"Owen Gallagher\",\n  \"date\": \"2026-04-17\",\n  \"city\": \"Philadelphia\",\n  \"amount\": 950.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_17",
+          "latency_ms": 381.93,
+          "text": "{\n  \"name\": \"Amina Diallo\",\n  \"date\": \"2026-05-21\",\n  \"city\": \"Ottawa\",\n  \"amount\": 1635.20\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_18",
+          "latency_ms": 379.49,
+          "text": "{\n  \"name\": \"Viktor Novak\",\n  \"date\": \"2026-06-03\",\n  \"city\": \"Prague\",\n  \"amount\": 1420.60\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_19",
+          "latency_ms": 358.08,
+          "text": "{\n  \"name\": \"Grace Chen\",\n  \"date\": \"2026-07-19\",\n  \"city\": \"Raleigh\",\n  \"amount\": 1000.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_20",
+          "latency_ms": 348.08,
+          "text": "{\n  \"name\": \"Benjamin Brooks\",\n  \"date\": \"2026-08-12\",\n  \"city\": \"Detroit\",\n  \"amount\": 534.90\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_21",
+          "latency_ms": 409.36,
+          "text": "{\n  \"name\": \"Ananya Deshmukh\",\n  \"date\": \"2026-09-25\",\n  \"city\": \"Bengaluru\",\n  \"amount\": 2190.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_22",
+          "latency_ms": 375.57,
+          "text": "{\n  \"name\": \"Lukas Weber\",\n  \"date\": \"2026-10-08\",\n  \"city\": \"Munich\",\n  \"amount\": 415.75\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_23",
+          "latency_ms": 358.49,
+          "text": "{\n  \"name\": \"Isabel Romero\",\n  \"date\": \"2026-11-16\",\n  \"city\": \"Madrid\",\n  \"amount\": 264.30\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_24",
+          "latency_ms": 357.22,
+          "text": "{\n  \"name\": \"Daniel Kim\",\n  \"date\": \"2026-12-01\",\n  \"city\": \"Seoul\",\n  \"amount\": 3180.45\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_25",
+          "latency_ms": 394.32,
+          "text": "{\n  \"name\": \"Freja Sorensen\",\n  \"date\": \"2026-01-11\",\n  \"city\": \"Copenhagen\",\n  \"amount\": 5400.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_26",
+          "latency_ms": 377.3,
+          "text": "{\n  \"name\": \"Mateo Silva\",\n  \"date\": \"2026-02-26\",\n  \"city\": \"Lisbon\",\n  \"amount\": 1790.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_27",
+          "latency_ms": 360.89,
+          "text": "{\n  \"name\": \"Chloe Martin\",\n  \"date\": \"2026-03-05\",\n  \"city\": \"Lyon\",\n  \"amount\": 688.10\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_28",
+          "latency_ms": 378.92,
+          "text": "{\n  \"name\": \"Yusuf Demir\",\n  \"date\": \"2026-04-29\",\n  \"city\": \"Istanbul\",\n  \"amount\": 1350.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_29",
+          "latency_ms": 374.38,
+          "text": "{\n  \"name\": \"Ingrid Solberg\",\n  \"date\": \"2026-05-13\",\n  \"city\": \"Oslo\",\n  \"amount\": 2640.80\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_30",
+          "latency_ms": 376.07,
+          "text": "{\n  \"name\": \"Noah Goldstein\",\n  \"date\": \"2026-06-24\",\n  \"city\": \"Pittsburgh\",\n  \"amount\": 295.60\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_31",
+          "latency_ms": 386.35,
+          "text": "{\n  \"name\": \"Fatima Al-Sayed\",\n  \"date\": \"2026-07-31\",\n  \"city\": \"Amman\",\n  \"amount\": 4125.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_32",
+          "latency_ms": 349.63,
+          "text": "{\n  \"name\": \"Ethan Patel\",\n  \"date\": \"2026-08-06\",\n  \"city\": \"Dallas\",\n  \"amount\": 812.35\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_33",
+          "latency_ms": 366.67,
+          "text": "{\n  \"name\": \"Camille Laurent\",\n  \"date\": \"2026-09-18\",\n  \"city\": \"Brussels\",\n  \"amount\": 2050.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_34",
+          "latency_ms": 384.24,
+          "text": "{\n  \"name\": \"Tomasz Zielinski\",\n  \"date\": \"2026-10-22\",\n  \"city\": \"Warsaw\",\n  \"amount\": 3760.90\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_35",
+          "latency_ms": 358.52,
+          "text": "{\n  \"name\": \"Rachel Goldstein\",\n  \"date\": \"2026-11-09\",\n  \"city\": \"Miami\",\n  \"amount\": 1940.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_36",
+          "latency_ms": 375.64,
+          "text": "{\n  \"name\": \"Hiroto Sato\",\n  \"date\": \"2026-12-14\",\n  \"city\": \"Osaka\",\n  \"amount\": 578.25\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_37",
+          "latency_ms": 367.67,
+          "text": "{\n  \"name\": \"Olivia Bennett\",\n  \"date\": \"2026-01-18\",\n  \"city\": \"Edinburgh\",\n  \"amount\": 2915.40\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_38",
+          "latency_ms": 375.23,
+          "text": "{\n  \"name\": \"Gabriel Costa\",\n  \"date\": \"2026-02-07\",\n  \"city\": \"Lisbon\",\n  \"amount\": 1082.65\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_39",
+          "latency_ms": 374.91,
+          "text": "{\n  \"name\": \"Astrid Lindholm\",\n  \"date\": \"2026-03-21\",\n  \"city\": \"Stockholm\",\n  \"amount\": 649.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_40",
+          "latency_ms": 375.05,
+          "text": "{\n  \"name\": \"Omar Farooq\",\n  \"date\": \"2026-04-10\",\n  \"city\": \"Houston\",\n  \"amount\": 1475.85\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        }
+      ]
+    }
+  },
+  "hf": {
+    "engine": "hf",
+    "status": "ok",
+    "loader_note": "transformers + AutoAWQForCausalLM.from_quantized (fuse_layers=False, safetensors=True, device_map={'': 0})",
+    "single": {
+      "latency": {
+        "count": 40,
+        "mean_ms": 1240.4503947560443,
+        "p50_ms": 1244.039977551438,
+        "p99_ms": 1369.4390224374365,
+        "min_ms": 1125.5442049587145,
+        "max_ms": 1380.4946589516476
+      },
+      "wall_time_s": 49.639,
+      "docs_per_s": 0.81
+    },
+    "batched": {
+      "batch_size": 40,
+      "wall_time_s": 4.116,
+      "docs_per_s": 9.72
+    },
+    "quality": {
+      "total": 40,
+      "json_parse_count": 40,
+      "json_parse_pct": 100.0,
+      "schema_valid_count": 40,
+      "schema_valid_pct": 100.0,
+      "exact_field_match_count": 40,
+      "exact_field_match_pct": 100.0,
+      "failure_reasons": {},
+      "items": [
+        {
+          "id": "ext_01",
+          "latency_ms": 1212.61,
+          "text": "{\n  \"name\": \"Elena Vance\",\n  \"date\": \"2026-03-14\",\n  \"city\": \"Seattle\",\n  \"amount\": 1284.50\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_02",
+          "latency_ms": 1214.62,
+          "text": "{\n  \"name\": \"Marcus Halvorsen\",\n  \"date\": \"2026-01-22\",\n  \"city\": \"Chicago\",\n  \"amount\": 3400\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_03",
+          "latency_ms": 1224.54,
+          "text": "{\n  \"name\": \"Priya Natarajan\",\n  \"date\": \"2026-04-03\",\n  \"city\": \"Austin\",\n  \"amount\": 475.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_04",
+          "latency_ms": 1189.01,
+          "text": "{\n  \"name\": \"David Okafor\",\n  \"date\": \"2026-02-19\",\n  \"city\": \"Denver\",\n  \"amount\": 890.25\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_05",
+          "latency_ms": 1253.17,
+          "text": "{\n  \"name\": \"Hannah Lindqvist\",\n  \"date\": \"2026-05-08\",\n  \"city\": \"Boston\",\n  \"amount\": 6250.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_06",
+          "latency_ms": 1125.54,
+          "text": "{\n  \"name\": \"Carlos Mendoza\",\n  \"date\": \"2026-06-11\",\n  \"city\": \"Portland\",\n  \"amount\": 612.75\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_07",
+          "latency_ms": 1248.74,
+          "text": "{\n  \"name\": \"Mei-Ling Zhou\",\n  \"date\": \"2026-07-04\",\n  \"city\": \"Toronto\",\n  \"amount\": 1145.80\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_08",
+          "latency_ms": 1254.11,
+          "text": "{\n  \"name\": \"Samuel Adeyemi\",\n  \"date\": \"2026-08-27\",\n  \"city\": \"Atlanta\",\n  \"amount\": 2310.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_09",
+          "latency_ms": 1306.71,
+          "text": "{\n  \"name\": \"Clara Kowalski\",\n  \"date\": \"2026-09-09\",\n  \"city\": \"Minneapolis\",\n  \"amount\": 328.40\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_10",
+          "latency_ms": 1352.15,
+          "text": "{\n  \"name\": \"Tariq Al-Mansoor\",\n  \"date\": \"2026-10-15\",\n  \"city\": \"San Diego\",\n  \"amount\": 4950.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_11",
+          "latency_ms": 1302.7,
+          "text": "{\n  \"name\": \"Sofia Pellegrini\",\n  \"date\": \"2026-11-02\",\n  \"city\": \"Montreal\",\n  \"amount\": 742.15\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_12",
+          "latency_ms": 1299.96,
+          "text": "{\n  \"name\": \"Kenji Takahashi\",\n  \"date\": \"2026-12-06\",\n  \"city\": \"Vancouver\",\n  \"amount\": 8500.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_13",
+          "latency_ms": 1161.24,
+          "text": "{\n  \"name\": \"Rebecca Morales\",\n  \"date\": \"2026-01-30\",\n  \"city\": \"Phoenix\",\n  \"amount\": 189.95\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_14",
+          "latency_ms": 1245.7,
+          "text": "{\n  \"name\": \"Liam O'Connor\",\n  \"date\": \"2026-02-14\",\n  \"city\": \"Dublin\",\n  \"amount\": 1520.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_15",
+          "latency_ms": 1266.0,
+          "text": "{\n  \"name\": \"Nadia Benali\",\n  \"date\": \"2026-03-28\",\n  \"city\": \"Zurich\",\n  \"amount\": 2875.50\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_16",
+          "latency_ms": 1150.68,
+          "text": "{\n  \"name\": \"Owen Gallagher\",\n  \"date\": \"2026-04-17\",\n  \"city\": \"Philadelphia\",\n  \"amount\": 950.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_17",
+          "latency_ms": 1282.24,
+          "text": "{\n  \"name\": \"Amina Diallo\",\n  \"date\": \"2026-05-21\",\n  \"city\": \"Ottawa\",\n  \"amount\": 1635.20\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_18",
+          "latency_ms": 1291.01,
+          "text": "{\n  \"name\": \"Viktor Novak\",\n  \"date\": \"2026-06-03\",\n  \"city\": \"Prague\",\n  \"amount\": 1420.60\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_19",
+          "latency_ms": 1194.66,
+          "text": "{\n  \"name\": \"Grace Chen\",\n  \"date\": \"2026-07-19\",\n  \"city\": \"Raleigh\",\n  \"amount\": 1000.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_20",
+          "latency_ms": 1170.37,
+          "text": "{\n  \"name\": \"Benjamin Brooks\",\n  \"date\": \"2026-08-12\",\n  \"city\": \"Detroit\",\n  \"amount\": 534.90\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_21",
+          "latency_ms": 1380.49,
+          "text": "{\n  \"name\": \"Ananya Deshmukh\",\n  \"date\": \"2026-09-25\",\n  \"city\": \"Bengaluru\",\n  \"amount\": 2190.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_22",
+          "latency_ms": 1252.22,
+          "text": "{\n  \"name\": \"Lukas Weber\",\n  \"date\": \"2026-10-08\",\n  \"city\": \"Munich\",\n  \"amount\": 415.75\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_23",
+          "latency_ms": 1180.34,
+          "text": "{\n  \"name\": \"Isabel Romero\",\n  \"date\": \"2026-11-16\",\n  \"city\": \"Madrid\",\n  \"amount\": 264.30\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_24",
+          "latency_ms": 1200.74,
+          "text": "{\n  \"name\": \"Daniel Kim\",\n  \"date\": \"2026-12-01\",\n  \"city\": \"Seoul\",\n  \"amount\": 3180.45\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_25",
+          "latency_ms": 1284.9,
+          "text": "{\n  \"name\": \"Freja Sorensen\",\n  \"date\": \"2026-01-11\",\n  \"city\": \"Copenhagen\",\n  \"amount\": 5400.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_26",
+          "latency_ms": 1226.01,
+          "text": "{\n  \"name\": \"Mateo Silva\",\n  \"date\": \"2026-02-26\",\n  \"city\": \"Lisbon\",\n  \"amount\": 1790.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_27",
+          "latency_ms": 1201.34,
+          "text": "{\n  \"name\": \"Chloe Martin\",\n  \"date\": \"2026-03-05\",\n  \"city\": \"Lyon\",\n  \"amount\": 688.10\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_28",
+          "latency_ms": 1260.35,
+          "text": "{\n  \"name\": \"Yusuf Demir\",\n  \"date\": \"2026-04-29\",\n  \"city\": \"Istanbul\",\n  \"amount\": 1350.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_29",
+          "latency_ms": 1238.24,
+          "text": "{\n  \"name\": \"Ingrid Solberg\",\n  \"date\": \"2026-05-13\",\n  \"city\": \"Oslo\",\n  \"amount\": 2640.80\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_30",
+          "latency_ms": 1242.38,
+          "text": "{\n  \"name\": \"Noah Goldstein\",\n  \"date\": \"2026-06-24\",\n  \"city\": \"Pittsburgh\",\n  \"amount\": 295.60\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_31",
+          "latency_ms": 1289.3,
+          "text": "{\n  \"name\": \"Fatima Al-Sayed\",\n  \"date\": \"2026-07-31\",\n  \"city\": \"Amman\",\n  \"amount\": 4125.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_32",
+          "latency_ms": 1145.46,
+          "text": "{\n  \"name\": \"Ethan Patel\",\n  \"date\": \"2026-08-06\",\n  \"city\": \"Dallas\",\n  \"amount\": 812.35\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_33",
+          "latency_ms": 1238.88,
+          "text": "{\n  \"name\": \"Camille Laurent\",\n  \"date\": \"2026-09-18\",\n  \"city\": \"Brussels\",\n  \"amount\": 2050.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_34",
+          "latency_ms": 1290.93,
+          "text": "{\n  \"name\": \"Tomasz Zielinski\",\n  \"date\": \"2026-10-22\",\n  \"city\": \"Warsaw\",\n  \"amount\": 3760.90\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_35",
+          "latency_ms": 1209.22,
+          "text": "{\n  \"name\": \"Rachel Goldstein\",\n  \"date\": \"2026-11-09\",\n  \"city\": \"Miami\",\n  \"amount\": 1940.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_36",
+          "latency_ms": 1271.55,
+          "text": "{\n  \"name\": \"Hiroto Sato\",\n  \"date\": \"2026-12-14\",\n  \"city\": \"Osaka\",\n  \"amount\": 578.25\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_37",
+          "latency_ms": 1222.64,
+          "text": "{\n  \"name\": \"Olivia Bennett\",\n  \"date\": \"2026-01-18\",\n  \"city\": \"Edinburgh\",\n  \"amount\": 2915.40\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_38",
+          "latency_ms": 1273.01,
+          "text": "{\n  \"name\": \"Gabriel Costa\",\n  \"date\": \"2026-02-07\",\n  \"city\": \"Lisbon\",\n  \"amount\": 1082.65\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_39",
+          "latency_ms": 1247.42,
+          "text": "{\n  \"name\": \"Astrid Lindholm\",\n  \"date\": \"2026-03-21\",\n  \"city\": \"Stockholm\",\n  \"amount\": 649.00\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        },
+        {
+          "id": "ext_40",
+          "latency_ms": 1216.82,
+          "text": "{\n  \"name\": \"Omar Farooq\",\n  \"date\": \"2026-04-10\",\n  \"city\": \"Houston\",\n  \"amount\": 1475.85\n}",
+          "json_parsed": true,
+          "schema_valid": true,
+          "exact_field_match": true,
+          "failure_reason": null
+        }
+      ]
+    }
+  }
+}
