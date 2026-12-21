@@ -1,0 +1,116 @@
+{
+  "eval_dataset": "finetune/data/eval_200_seed42.jsonl",
+  "num_examples": 200,
+  "sampling": {
+    "temperature": 0.0,
+    "do_sample": false,
+    "max_new_tokens": 48
+  },
+  "base": {
+    "correct": 45,
+    "total": 200,
+    "top1_accuracy_pct": 22.5,
+    "unparsed_count": 0,
+    "wall_time_s": 62.87
+  },
+  "finetuned": {
+    "correct": 181,
+    "total": 200,
+    "top1_accuracy_pct": 90.5,
+    "unparsed_count": 0,
+    "wall_time_s": 59.28
+  },
+  "delta_pp": 68.0,
+  "side_by_side_10": [
+    {
+      "id": "eval_0001",
+      "user_id": 29185,
+      "target": "F. Austin Powers: The Spy Who Shagged Me (1999)",
+      "base_output": "E. Nana (2005)",
+      "base_correct": false,
+      "tuned_output": "F. Austin Powers: The Spy Who Shagged Me (1999)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0002",
+      "user_id": 6557,
+      "target": "G. Perez Family, The (1995)",
+      "base_output": "G. The Perez Family (1995)",
+      "base_correct": true,
+      "tuned_output": "G. Perez Family, The (1995)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0003",
+      "user_id": 72098,
+      "target": "H. Tales from Earthsea (Gedo Senki) (2006)",
+      "base_output": "E. Big Bad Wolf (2006) [Comedy, Horror]\n\nThis movie's genre mix of comedy and horror is consistent with the user's past preferences, particularly the blend of comedy and sci-fi in Dude, Where's My Car",
+      "base_correct": false,
+      "tuned_output": "H. Tales from Earthsea (Gedo Senki) (2006)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0004",
+      "user_id": 64197,
+      "target": "C. 101 Reykjavik (101 Reykjav\u00edk) (2000)",
+      "base_output": "A. The Deep End of the Ocean (1999)",
+      "base_correct": false,
+      "tuned_output": "A. Deep End of the Ocean, The (1999)",
+      "tuned_correct": false
+    },
+    {
+      "id": "eval_0005",
+      "user_id": 58514,
+      "target": "H. Skulls, The (2000)",
+      "base_output": "E. Date Movie (2006)",
+      "base_correct": false,
+      "tuned_output": "H. Skulls, The (2000)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0006",
+      "user_id": 36580,
+      "target": "F. Bohemian Rhapsody (2018)",
+      "base_output": "A. Zatoichi at Large (Zat\u00f4ichi goy\u00f4-tabi) (1972)\n\nReasoning: The user's watch history suggests a preference for action-packed and thrilling movies, particularly those with a mix of genres (",
+      "base_correct": false,
+      "tuned_output": "F. Bohemian Rhapsody (2018)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0007",
+      "user_id": 26869,
+      "target": "H. Lord of the Rings: The Two Towers, The (2002)",
+      "base_output": "C. Ferdinand (2017)",
+      "base_correct": false,
+      "tuned_output": "H. Lord of the Rings: The Two Towers, The (2002)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0008",
+      "user_id": 142965,
+      "target": "A. Over the Hedge (2006)",
+      "base_output": "A. Over the Hedge (2006)",
+      "base_correct": true,
+      "tuned_output": "A. Over the Hedge (2006)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0009",
+      "user_id": 22791,
+      "target": "C. Star Trek II: The Wrath of Khan (1982)",
+      "base_output": "A. Ma (2015)",
+      "base_correct": false,
+      "tuned_output": "C. Star Trek II: The Wrath of Khan (1982)",
+      "tuned_correct": true
+    },
+    {
+      "id": "eval_0010",
+      "user_id": 154795,
+      "target": "G. Lion King, The (1994)",
+      "base_output": "E. The Taste of Others (Le go\u00fbt des autres) (2000)",
+      "base_correct": false,
+      "tuned_output": "G. Lion King, The (1994)",
+      "tuned_correct": true
+    }
+  ]
+}

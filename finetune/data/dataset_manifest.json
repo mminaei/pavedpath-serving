@@ -1,0 +1,17 @@
+{
+  "source": "Project 1 processed MovieLens 25M sequences (Protocol A leave-last-2-out)",
+  "processed_dir": "~/data/movielens/processed",
+  "raw_movielens_dir": "~/data/movielens/ml-25m",
+  "total_users": 162541,
+  "total_catalog_items": 59047,
+  "train_active_catalog_items": 58932,
+  "total_train_interactions": 24675013,
+  "test_token_column_loaded": false,
+  "seed": 42,
+  "max_history_items": 15,
+  "num_candidates": 10,
+  "negative_sampling": "uniform without replacement over train-active catalog excluding user history and target",
+  "train_examples": 2000,
+  "eval_examples": 200,
+  "disjoint_users_verified": true
+}

@@ -1,0 +1,190 @@
+{
+  "winning_rung": "Rung 2: vLLM HTTP LoRA on AWQ serving weights",
+  "attempts": [
+    {
+      "rung": "Rung 1: vLLM HTTP LoRA on BF16 base",
+      "status": "failed",
+      "error": "exited rc=1: RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}"
+    },
+    {
+      "rung": "Rung 2: vLLM HTTP LoRA on AWQ serving weights",
+      "status": "ok",
+      "ready_s": 120.2,
+      "endpoint": "http://127.0.0.1:8000/v1/chat/completions",
+      "served_adapter_name": "reco-ranker",
+      "correct_of_10": 10,
+      "replies": [
+        {
+          "id": "eval_0001",
+          "user_id": 29185,
+          "target": "F. Austin Powers: The Spy Who Shagged Me (1999)",
+          "reply": "F. Austin Powers: The Spy Who Shagged Me (1999)",
+          "predicted_letter": "F",
+          "correct": true
+        },
+        {
+          "id": "eval_0002",
+          "user_id": 6557,
+          "target": "G. Perez Family, The (1995)",
+          "reply": "G. Perez Family, The (1995)",
+          "predicted_letter": "G",
+          "correct": true
+        },
+        {
+          "id": "eval_0003",
+          "user_id": 72098,
+          "target": "H. Tales from Earthsea (Gedo Senki) (2006)",
+          "reply": "H. Tales from Earthsea (Gedo Senki) (2006)",
+          "predicted_letter": "H",
+          "correct": true
+        },
+        {
+          "id": "eval_0004",
+          "user_id": 64197,
+          "target": "C. 101 Reykjavik (101 Reykjav\u00edk) (2000)",
+          "reply": "C. 101 Reykjavik (101 Reykjav\u00edk) (2000)",
+          "predicted_letter": "C",
+          "correct": true
+        },
+        {
+          "id": "eval_0005",
+          "user_id": 58514,
+          "target": "H. Skulls, The (2000)",
+          "reply": "H. Skulls, The (2000)",
+          "predicted_letter": "H",
+          "correct": true
+        },
+        {
+          "id": "eval_0006",
+          "user_id": 36580,
+          "target": "F. Bohemian Rhapsody (2018)",
+          "reply": "F. Bohemian Rhapsody (2018)",
+          "predicted_letter": "F",
+          "correct": true
+        },
+        {
+          "id": "eval_0007",
+          "user_id": 26869,
+          "target": "H. Lord of the Rings: The Two Towers, The (2002)",
+          "reply": "H. Lord of the Rings: The Two Towers, The (2002)",
+          "predicted_letter": "H",
+          "correct": true
+        },
+        {
+          "id": "eval_0008",
+          "user_id": 142965,
+          "target": "A. Over the Hedge (2006)",
+          "reply": "A. Over the Hedge (2006)",
+          "predicted_letter": "A",
+          "correct": true
+        },
+        {
+          "id": "eval_0009",
+          "user_id": 22791,
+          "target": "C. Star Trek II: The Wrath of Khan (1982)",
+          "reply": "C. Star Trek II: The Wrath of Khan (1982)",
+          "predicted_letter": "C",
+          "correct": true
+        },
+        {
+          "id": "eval_0010",
+          "user_id": 154795,
+          "target": "G. Lion King, The (1994)",
+          "reply": "G. Lion King, The (1994)",
+          "predicted_letter": "G",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "rung": "Rung 2: vLLM HTTP LoRA on AWQ serving weights",
+    "status": "ok",
+    "ready_s": 120.2,
+    "endpoint": "http://127.0.0.1:8000/v1/chat/completions",
+    "served_adapter_name": "reco-ranker",
+    "correct_of_10": 10,
+    "replies": [
+      {
+        "id": "eval_0001",
+        "user_id": 29185,
+        "target": "F. Austin Powers: The Spy Who Shagged Me (1999)",
+        "reply": "F. Austin Powers: The Spy Who Shagged Me (1999)",
+        "predicted_letter": "F",
+        "correct": true
+      },
+      {
+        "id": "eval_0002",
+        "user_id": 6557,
+        "target": "G. Perez Family, The (1995)",
+        "reply": "G. Perez Family, The (1995)",
+        "predicted_letter": "G",
+        "correct": true
+      },
+      {
+        "id": "eval_0003",
+        "user_id": 72098,
+        "target": "H. Tales from Earthsea (Gedo Senki) (2006)",
+        "reply": "H. Tales from Earthsea (Gedo Senki) (2006)",
+        "predicted_letter": "H",
+        "correct": true
+      },
+      {
+        "id": "eval_0004",
+        "user_id": 64197,
+        "target": "C. 101 Reykjavik (101 Reykjav\u00edk) (2000)",
+        "reply": "C. 101 Reykjavik (101 Reykjav\u00edk) (2000)",
+        "predicted_letter": "C",
+        "correct": true
+      },
+      {
+        "id": "eval_0005",
+        "user_id": 58514,
+        "target": "H. Skulls, The (2000)",
+        "reply": "H. Skulls, The (2000)",
+        "predicted_letter": "H",
+        "correct": true
+      },
+      {
+        "id": "eval_0006",
+        "user_id": 36580,
+        "target": "F. Bohemian Rhapsody (2018)",
+        "reply": "F. Bohemian Rhapsody (2018)",
+        "predicted_letter": "F",
+        "correct": true
+      },
+      {
+        "id": "eval_0007",
+        "user_id": 26869,
+        "target": "H. Lord of the Rings: The Two Towers, The (2002)",
+        "reply": "H. Lord of the Rings: The Two Towers, The (2002)",
+        "predicted_letter": "H",
+        "correct": true
+      },
+      {
+        "id": "eval_0008",
+        "user_id": 142965,
+        "target": "A. Over the Hedge (2006)",
+        "reply": "A. Over the Hedge (2006)",
+        "predicted_letter": "A",
+        "correct": true
+      },
+      {
+        "id": "eval_0009",
+        "user_id": 22791,
+        "target": "C. Star Trek II: The Wrath of Khan (1982)",
+        "reply": "C. Star Trek II: The Wrath of Khan (1982)",
+        "predicted_letter": "C",
+        "correct": true
+      },
+      {
+        "id": "eval_0010",
+        "user_id": 154795,
+        "target": "G. Lion King, The (1994)",
+        "reply": "G. Lion King, The (1994)",
+        "predicted_letter": "G",
+        "correct": true
+      }
+    ]
+  }
+}

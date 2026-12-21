@@ -71,3 +71,25 @@ def test_extraction_dataset() -> None:
         exp = r["expected"]
         assert set(exp.keys()) == {"name", "date", "city", "amount"}
         assert isinstance(exp["amount"], (int, float))
+
+
+def test_finetune_movielens_datasets() -> None:
+    train_path = REPO_ROOT / "finetune" / "data" / "train_2000_seed42.jsonl"
+    eval_path = REPO_ROOT / "finetune" / "data" / "eval_200_seed42.jsonl"
+    if not (train_path.exists() and eval_path.exists()):
+        return
+    train_rows = _load_jsonl(train_path)
+    eval_rows = _load_jsonl(eval_path)
+    assert len(train_rows) == 2000
+    assert len(eval_rows) == 200
+    train_users = {r["user_id"] for r in train_rows}
+    eval_users = {r["user_id"] for r in eval_rows}
+    assert len(train_users) == 2000
+    assert len(eval_users) == 200
+    assert len(train_users & eval_users) == 0
+    for r in train_rows[:50] + eval_rows:
+        assert len(r["candidates"]) == 10
+        letters = [c["letter"] for c in r["candidates"]]
+        assert letters == [chr(ord("A") + i) for i in range(10)]
+        match = [c for c in r["candidates"] if c["letter"] == r["correct_letter"]]
+        assert len(match) == 1 and match[0]["title"] == r["correct_title"]
