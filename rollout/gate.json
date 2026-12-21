@@ -1,0 +1,11 @@
+{
+  "gate_version": "1.0",
+  "committed_before_run": true,
+  "baseline_source": "results/raw_server_load.json (Phase 3 bare vLLM concurrency=1 E2E p99)",
+  "baseline_p99_ms": 2188.6,
+  "max_p99_latency_ratio": 1.5,
+  "max_p99_ms": 3282.9,
+  "max_error_rate": 0.02,
+  "min_canary_requests": 10,
+  "default_canary_share": 0.2
+}

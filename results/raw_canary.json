@@ -1,0 +1,165 @@
+{
+  "gate": {
+    "gate_version": "1.0",
+    "committed_before_run": true,
+    "baseline_source": "results/raw_server_load.json (Phase 3 bare vLLM concurrency=1 E2E p99)",
+    "baseline_p99_ms": 2188.6,
+    "max_p99_latency_ratio": 1.5,
+    "max_p99_ms": 3282.9,
+    "max_error_rate": 0.02,
+    "min_canary_requests": 10,
+    "default_canary_share": 0.2
+  },
+  "demos": [
+    {
+      "demo_name": "healthy",
+      "canary_config": "canary_healthy",
+      "fault_name": null,
+      "execution_mode": "sequential_16gb_vram_limit",
+      "dual_probe_note": "Dual-instance startup rejected on 16 GB VRAM (stable=True: ready in 31.1s; canary=False: exited with rc=1: RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}). Executed stable and canary sequentially as real vLLM server processes.",
+      "timestamps": {
+        "start": "2026-12-20T20:15:33-06:00",
+        "canary_stage": "2026-12-20T20:16:59-06:00",
+        "gate_decision": "2026-12-20T20:19:47-06:00",
+        "post_action_verification": "2026-12-20T20:19:47-06:00",
+        "end": "2026-12-20T20:20:11-06:00"
+      },
+      "canary_share": 0.2,
+      "stage1_stable": {
+        "count": 58,
+        "success": 58,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency": {
+          "count": 58,
+          "mean_ms": 791.3289642350844,
+          "p50_ms": 375.48771052388474,
+          "p99_ms": 2169.215956098633,
+          "min_ms": 128.117447020486,
+          "max_ms": 2169.2655290244147
+        },
+        "sample_errors": []
+      },
+      "stage1_canary": {
+        "count": 14,
+        "success": 14,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency": {
+          "count": 14,
+          "mean_ms": 1531.9524985721469,
+          "p50_ms": 2163.7673854711466,
+          "p99_ms": 2173.1806768628303,
+          "min_ms": 373.6335439607501,
+          "max_ms": 2173.2344230404124
+        },
+        "sample_errors": []
+      },
+      "gate_decision": {
+        "verdict": "PASS",
+        "action": "PROMOTE_100_PERCENT",
+        "reasons": [
+          "all gate checks passed"
+        ]
+      },
+      "stage2_post_stable": {
+        "count": 0,
+        "success": 0,
+        "errors": 0,
+        "error_rate": 0.0
+      },
+      "stage2_post_canary": {
+        "count": 72,
+        "success": 72,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency": {
+          "count": 72,
+          "mean_ms": 954.0743644853743,
+          "p50_ms": 392.13240751996636,
+          "p99_ms": 2235.751027337974,
+          "min_ms": 136.12631510477513,
+          "max_ms": 2247.3773639649153
+        },
+        "sample_errors": []
+      }
+    },
+    {
+      "demo_name": "poisoned",
+      "canary_config": "canary_poisoned",
+      "fault_name": "truncated_max_model_len",
+      "execution_mode": "sequential_16gb_vram_limit",
+      "dual_probe_note": "Executed stable and canary sequentially as real vLLM server processes (16 GB VRAM holds one 8B AWQ engine cleanly).",
+      "timestamps": {
+        "start": "2026-12-20T20:20:15-06:00",
+        "canary_stage": "2026-12-20T20:20:15-06:00",
+        "gate_decision": "2026-12-20T20:23:02-06:00",
+        "post_action_verification": "2026-12-20T20:23:02-06:00",
+        "end": "2026-12-20T20:24:13-06:00"
+      },
+      "canary_share": 0.2,
+      "stage1_stable": {
+        "count": 58,
+        "success": 58,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency": {
+          "count": 58,
+          "mean_ms": 792.961095618325,
+          "p50_ms": 376.2242569937371,
+          "p99_ms": 2176.618617295753,
+          "min_ms": 127.5702880229801,
+          "max_ms": 2178.5552060464397
+        },
+        "sample_errors": []
+      },
+      "stage1_canary": {
+        "count": 14,
+        "success": 5,
+        "errors": 9,
+        "error_rate": 0.6429,
+        "latency": {
+          "count": 5,
+          "mean_ms": 384.38111301511526,
+          "p50_ms": 388.4461980778724,
+          "p99_ms": 389.2599842697382,
+          "min_ms": 370.58111699298024,
+          "max_ms": 389.2713059904054
+        },
+        "sample_errors": [
+          "HTTP 400: {\"error\":{\"message\":\"max_tokens=256 cannot be greater than max_model_len=192. Please request fewer output tokens. (parameter=max_tokens, value=256)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code",
+          "HTTP 400: {\"error\":{\"message\":\"max_tokens=256 cannot be greater than max_model_len=192. Please request fewer output tokens. (parameter=max_tokens, value=256)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code",
+          "HTTP 400: {\"error\":{\"message\":\"max_tokens=256 cannot be greater than max_model_len=192. Please request fewer output tokens. (parameter=max_tokens, value=256)\",\"type\":\"BadRequestError\",\"param\":\"max_tokens\",\"code"
+        ]
+      },
+      "gate_decision": {
+        "verdict": "FAIL",
+        "action": "ROLLBACK_TO_STABLE",
+        "reasons": [
+          "error_rate=0.6429 > max=0.0200"
+        ]
+      },
+      "stage2_post_stable": {
+        "count": 72,
+        "success": 72,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency": {
+          "count": 72,
+          "mean_ms": 955.0950432603713,
+          "p50_ms": 394.67933046398684,
+          "p99_ms": 2235.030435693916,
+          "min_ms": 147.5457230117172,
+          "max_ms": 2246.2408429710194
+        },
+        "sample_errors": []
+      },
+      "stage2_post_canary": {
+        "count": 0,
+        "success": 0,
+        "errors": 0,
+        "error_rate": 0.0
+      }
+    }
+  ]
+}
