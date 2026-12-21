@@ -31,6 +31,7 @@ All Python dependencies are frozen in `requirements.txt` (generated via `pip fre
 | FlashInfer | `0.7.2.post1` |
 | OpenAI Triton (Python) | `3.8.0` |
 | Triton Container Image | `nvcr.io/nvidia/tritonserver:26.11-vllm-python-py3` |
+| Triton Image Digest | `sha256:6e33b9d1956c2e2ce89db49b7f2f6d870c2a9274562a735932908ec2251ce057` |
 
 > Note: In `transformers==5.20.2`, `AwqQuantizer` requires `gptqmodel` (replacing deprecated `autoawq`). Both `autoawq==0.2.9` and `gptqmodel==7.6.0` are pinned in `requirements.txt`.
 
