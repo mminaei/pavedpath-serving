@@ -1,0 +1,122 @@
+{
+  "backend": "openai",
+  "endpoint_url": "http://127.0.0.1:8000/v1/completions",
+  "model_name": "hugging-quants/Meta-Llama-3.1-8B-Instruct-AWQ-INT4",
+  "chat_smoke_status": "HTTP 200",
+  "levels": [
+    {
+      "concurrency": 1,
+      "num_requests": 32,
+      "success_count": 32,
+      "error_count": 0,
+      "sample_errors": [],
+      "wall_time_s": 52.628,
+      "total_output_tokens": 6183,
+      "aggregate_output_tok_per_s": 117.48,
+      "ttft": {
+        "count": 32,
+        "mean_ms": 25.219399944035104,
+        "p50_ms": 25.96403000643477,
+        "p99_ms": 35.999524352373555,
+        "min_ms": 19.452682929113507,
+        "max_ms": 36.70394199434668
+      },
+      "itl": {
+        "count": 32,
+        "mean_ms": 8.418634385620026,
+        "p50_ms": 8.416706384342238,
+        "p99_ms": 8.5774436153767,
+        "min_ms": 8.202412076151141,
+        "max_ms": 8.58970162852739
+      },
+      "e2e": {
+        "count": 32,
+        "mean_ms": 1644.5832052449987,
+        "p50_ms": 2170.0733010075055,
+        "p99_ms": 2188.5993581917137,
+        "min_ms": 128.3942429581657,
+        "max_ms": 2190.9736689412966
+      }
+    },
+    {
+      "concurrency": 8,
+      "num_requests": 32,
+      "success_count": 32,
+      "error_count": 0,
+      "sample_errors": [],
+      "wall_time_s": 7.617,
+      "total_output_tokens": 6183,
+      "aggregate_output_tok_per_s": 811.79,
+      "ttft": {
+        "count": 32,
+        "mean_ms": 33.539463071065256,
+        "p50_ms": 30.272507923655212,
+        "p99_ms": 46.87358767609112,
+        "min_ms": 25.788306957110763,
+        "max_ms": 47.100609983317554
+      },
+      "itl": {
+        "count": 32,
+        "mean_ms": 8.673662277828408,
+        "p50_ms": 8.719081951159179,
+        "p99_ms": 8.804901110793592,
+        "min_ms": 8.224753152507429,
+        "max_ms": 8.805825200169256
+      },
+      "e2e": {
+        "count": 32,
+        "mean_ms": 1711.732673964434,
+        "p50_ms": 2255.1387659623288,
+        "p99_ms": 2281.2056899862364,
+        "min_ms": 153.2722570700571,
+        "max_ms": 2283.658175030723
+      }
+    },
+    {
+      "concurrency": 32,
+      "num_requests": 32,
+      "success_count": 32,
+      "error_count": 0,
+      "sample_errors": [],
+      "wall_time_s": 3.16,
+      "total_output_tokens": 6183,
+      "aggregate_output_tok_per_s": 1956.9,
+      "ttft": {
+        "count": 32,
+        "mean_ms": 109.59477071810397,
+        "p50_ms": 138.616603508126,
+        "p99_ms": 138.90008226037025,
+        "min_ms": 46.07882502023131,
+        "max_ms": 138.90253903809935
+      },
+      "itl": {
+        "count": 32,
+        "mean_ms": 12.053981847307947,
+        "p50_ms": 11.834538348850009,
+        "p99_ms": 13.978290910013609,
+        "min_ms": 11.772736629399542,
+        "max_ms": 14.468915841112343
+      },
+      "e2e": {
+        "count": 32,
+        "mean_ms": 2392.5884841009974,
+        "p50_ms": 3155.6234220042825,
+        "p99_ms": 3157.0453359454405,
+        "min_ms": 263.1848669843748,
+        "max_ms": 3157.046544016339
+      },
+      "metrics": {
+        "snapshots_captured": 14,
+        "kv_cache_metric": "vllm:kv_cache_usage_perc",
+        "peak_kv_cache_usage_perc": 12.26,
+        "peak_num_requests_running": 30.0,
+        "peak_num_requests_waiting": 0.0,
+        "prompt_tokens_delta": 1977,
+        "generation_tokens_delta": 6183,
+        "server_gen_tok_per_s": 1956.9,
+        "triton_request_success_delta": null,
+        "triton_inference_count_delta": null
+      }
+    }
+  ]
+}
