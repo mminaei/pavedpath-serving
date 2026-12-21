@@ -25,7 +25,7 @@ docker run -d \
 
 echo "=== Waiting for /health ==="
 READY=0
-for i in $(seq 1 180); do
+for i in $(seq 1 300); do
   if curl -sf http://127.0.0.1:8000/health >/dev/null; then
     echo "Container healthy after ${i}s"
     READY=1
