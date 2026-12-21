@@ -17,9 +17,9 @@
 | **Phase 5** | Digest-pinned `Dockerfile`, `check_pins.py`, CPU tests, GitHub Actions CI, `smoke_gpu.sh` | **DONE** | [image_and_ci.md](image_and_ci.md) (CI run `50709194479` GREEN: `13/13` tests + Docker build; local GPU smoke passed in `166 s`, `vllm=0.33.0`, `cuda=13.0`) | `0b4da56`, `63814eb` | `1,275.77 s` (`21m 16s`) |
 | **Phase 6** | Pre-committed health gate & automated canary promotion / rollback | **DONE** | [canary.md](canary.md) (healthy `PASS` -> 100% `72/72`; poisoned `max_model_len=192` `64.3%` HTTP 400 -> `FAIL` -> auto-rollback -> `0/72` canary / `72/72` stable) | `232b4da` | `1,397.57 s` (`23m 18s`) |
 | **Phase 7** | MovieLens 25M QLoRA fine-tune (`300` steps), 200-user eval, vLLM LoRA serving | **DONE** | [finetune.md](finetune.md) (`22.50%` -> `90.50%`, `+68.00 pp`; live HTTP serving on Rung 2 AWQ+LoRA `10/10`) | `313a867` | `4,491.11 s` (`1h 14m 51s`) |
-| **Phase 8** | Final `README.md`, 1-page `decision_memo.md`, `FINAL_REPORT.md`, final gate | **DONE** | [README.md](../README.md), [decision_memo.md](decision_memo.md), this report (`14/14` CPU tests + `check_pins.py` green) | *(recorded at Phase 8 commit)* | `~90 s` (`~1m 30s`) |
+| **Phase 8** | Final `README.md`, 1-page `decision_memo.md`, `FINAL_REPORT.md`, final gate | **DONE** | [README.md](../README.md), [decision_memo.md](decision_memo.md), this report (`14/14` CPU tests + `check_pins.py` green) | `7973dee` | `90.26 s` (`1m 30s`) |
 
-- **Total Wall-Clock Time (Phase 0 start to Phase 8 commit):** **`~11,515 s` (`3h 11m 55s`)** (exact end-to-end timestamp recorded at commit push in final message).
+- **Total Wall-Clock Time (Phase 0 start to Phase 8 commit):** **`11,513.65 s` (`3h 11m 54s`)** (`2026-12-20T18:29:58-06:00` to `2026-12-20T21:41:52-06:00`; all 5 GitHub Actions CI runs on `main` passed green through run `50722941348`).
 
 ## Where Reality Differed From the Brief
 
